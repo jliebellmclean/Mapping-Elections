@@ -1,0 +1,102 @@
+---
+title: "PS 10 Write Up"
+format:
+  html: default
+  pdf: default
+  docx: default
+  rtf: default
+---
+Julia Liebell-McLean
+
+Problem Set #10
+
+November 10, 2025
+
+# Part 1: 2020 Election Results, by State
+
+Here are three different representations of the 2020 election results.
+
+First, here are the 2020 results, at the state level, using a Mercator projection.
+
+![](figures/mercator_state20.png){fig-align="center"}
+
+
+Next, the same data represented using an Albers projection. This one is nice because it pinches the northern part of US somewhat, and therefore Montana does not look quite so immense.
+
+![](figures/alber_state20.png){fig-align="center"}
+
+
+Finally, here is a map, drawn using statebins, of the election results in 2020. Rather than just indicate winner or loser, this map shows the margin of victory in favor of the Democratic and Republican candidates.
+
+![](figures/statebins20.png){fig-align="center"}
+
+
+# Part 2: 2016 to 2020 Swing
+
+Next, a set of maps to illustrate the swing between the margin of vote in 2016 versus in 2020. First, with the Albers projection and then using statebins.
+
+![](figures/albers_swing.png){fig-align="center"}
+
+
+![](figures/statebins_swing.png){fig-align="center"}
+
+
+# Part 3: County Level Maps in 2016
+
+Population Density by County:
+![](figures/pop_dens.png){fig-align="center"}
+
+
+Percent Black population by County
+![](figures/pct_black.png){fig-align="center"}
+
+
+Winner of 2016 Presidential Election:
+![](figures/winner16.png){fig-align="center"}
+
+
+County Lean in the 2016 Presidential Election:
+![](figures/lean16.png){fig-align="center"}
+
+
+# Part 4: County Level Maps for 2020:
+
+Winner of 2020 Presidential Election:
+![](figures/winner20.png){fig-align="center"}
+
+
+County “Lean” in the 2020 Presidential Election:
+![](figures/lean20.png){fig-align="center"}
+
+
+County Shift, 2016-2020:
+![](figures/swing1620.png){fig-align="center"}
+
+# Part 5: 2024 County Level Results and Swings
+County “Lean” in 2024:
+![](figures/lean24.png){fig-align="center"}
+
+
+County Shift, 2020-2024:
+![](figures/swing2024.png){fig-align="center"}
+
+
+
+County Shift, 2016-2024:
+![](figures/swing1624.png){fig-align="center"}
+
+
+# Part 6: Syracuse University
+Here is a map of the United States with the location of Syracuse University indicated
+![](figures/syracuse.png){fig-align="center"}
+
+
+# Part 7: ACC Schools
+Below is a map of all the Atlantic Coast Conference Schools, of which Syracuse is a part. I got the longitude and latitude data from Google Maps, by typing in the names of all eighteen schools (I got my ACC list from Wikipedia). I pasted the coordinates into an Excel file, and I include the .csv file on my GitHub in the data folder.
+
+![](figures/accschools.png){fig-align="center"}
+
+
+Of note are the many schools that are not on the Atlantic Coast, and indeed, not even remotely close to it. You can make a case that the State of New York touches the Atlantic, so maybe it makes sense for Syracuse to be in it. Same thing for the Virginia, Carolinas, and Georgia schools. But Louisville, Notre Daem, and SMU are quite silly, and the inclusion of Stanford and Cal really demonstrates how meaningless college conferences have become.
+
+
